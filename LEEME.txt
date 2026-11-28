@@ -1,0 +1,32 @@
+DAKOTA — REVISOR FORENSE v4.0
+=============================
+by Amsterdam
+
+INICIO
+- Ejecuta Iniciar_Forensics_Watcher.bat.
+- Elige S para solicitar permisos de administrador o N para continuar
+  con los permisos actuales. El análisis básico no requiere elevación.
+
+FUENTES DE SOLO LECTURA
+- Entradas de inicio Run y RunOnce.
+- Programas registrados en Windows.
+- Nombres de procesos activos.
+- Historial UserAssist.
+- Nombres y fechas de archivos Prefetch.
+
+INFORMES
+Los resultados se guardan en la carpeta forensic_report junto al programa:
+- informe_AAAAMMDD_HHMMSS.txt: detalle del análisis y resumen por fuente.
+- coincidencias_AAAAMMDD_HHMMSS.csv: coincidencias y errores para revisar
+  con una hoja de cálculo.
+Cada ejecución crea informes nuevos; no sobrescribe los anteriores.
+
+LIMITACIONES
+Las coincidencias se basan en términos heurísticos y pueden ser falsos
+positivos. Un nombre o un veredicto no demuestran que un archivo sea
+malicioso. Comprueba manualmente la ruta, la firma digital y el hash.
+Si una fuente no está disponible por permisos o por la configuración del
+sistema, el resultado puede estar incompleto.
+
+El programa no modifica el registro, no inyecta código, no termina procesos,
+no ejecuta los archivos encontrados y no envía datos por Internet.
